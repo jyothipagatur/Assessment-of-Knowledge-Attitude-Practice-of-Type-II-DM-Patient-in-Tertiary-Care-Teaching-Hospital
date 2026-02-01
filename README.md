@@ -1,0 +1,2 @@
+# Assessment-of-Knowledge-Attitude-Practice-of-Type-II-DM-Patient-in-Tertiary-Care-Teaching-Hospital
+This project titled “Assessment of Knowledge, Attitude &amp; Practice among Type-II Diabetes Mellitus Patients in a Tertiary Care Teaching Hospital” evaluates patients’ awareness, beliefs, and self-care behaviors. It also measures the impact of counselling in improving diabetes management and quality of life.  Is
